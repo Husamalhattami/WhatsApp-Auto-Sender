@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Auto-Sender",
+  "description": "تطبيق أتمتة إرسال رسائل واتساب التتابعية عبر خدمة إمكانية الوصول وتحديد جهات الاتصال",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

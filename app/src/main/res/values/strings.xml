@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WhatsApp Auto-Sender</string>
+    <string name="accessibility_service_label">مساعد إرسال واتساب التلقائي (WhatsApp Auto-Sender)</string>
+    <string name="accessibility_service_description">تُستخدم هذه الخدمة لاكتشاف زر الإرسال في تطبيق واتساب والنقر عليه تلقائياً لإرسال الرسائل التتابعية المحددة في التطبيق.</string>
+</resources>
